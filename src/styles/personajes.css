@@ -1,0 +1,152 @@
+.div{
+  text-align: center;
+}
+.personajes {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* Título principal */
+.personajes h1 {
+  text-align: center;
+  font-family: "Cinzel Decorative", serif;
+  font-size: 2.4rem;
+  margin-bottom: 30px;
+  color: var(--dorado-brillante);
+  text-shadow: 0 0 8px rgba(232, 200, 120, 0.65);
+}
+
+/* Estado: cargando - vacío */
+.estado-carga,
+.estado-vacio {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 1.3rem;
+  color: var(--texto);
+  font-family: "Cormorant Garamond", serif;
+}
+
+/* GRID DE PERSONAJES */
+.personajes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 30px;
+  margin-top: 20px;
+}
+
+/* TARJETA */
+.personaje-card {
+  background: var(--panel);
+  border: 2px solid var(--dorado);
+  border-radius: 12px;
+  box-shadow: 0 4px 8px var(--sombra);
+  overflow: hidden;
+  transition: 0.25s ease-in-out;
+}
+
+.personaje-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 22px rgba(223, 223, 223, 0.25);
+}
+
+/* IMAGEN DEL PERSONAJE */
+.personaje-img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover; /* 🔥 Llena la tarjeta completa */
+  background: #000;  /* Fondo oscuro si la imagen no cubre al 100% */
+  border-bottom: 2px solid var(--dorado);
+  padding: 0; /* 🔥 Importantísimo: sin padding */
+  display: block;
+}
+
+
+/* INFO DE LA TARJETA */
+.personaje-card div {
+  padding: 20px;
+  color: var(--blanco);
+}
+
+/* NOMBRE */
+.personaje-card h2 {
+  font-family: "Cinzel Decorative", serif;
+  font-size: 1.9rem;
+  color: var(--dorado-brillante);
+  margin-bottom: 14px;
+  text-align: center;
+  text-shadow: 0 0 8px rgba(232, 200, 120, 0.75);
+}
+
+/* DESCRIPCIÓN */
+.personaje-card p {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  text-align: justify;
+  color: rgba(255, 255, 255, 0.95);
+  font-family: "Cormorant Garamond", serif;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .personaje-img {
+    height: 200px;
+  }
+
+  .personaje-card h2 {
+    font-size: 1.6rem;
+  }
+
+  .personaje-card p {
+    font-size: 1.05rem;
+  }
+
+  .personajes-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* PLACEHOLDER */
+.placeholder {
+  background: rgba(255, 255, 255, 0.06);
+  border: 2px dashed var(--dorado);
+  padding: 40px 0;
+  color: var(--dorado-brillante);
+  text-align: center;
+  font-size: 1.2rem;
+  border-radius: 12px;
+}
+
+.personaje-rol {
+  font-size: 1.2rem;
+  color: var(--dorado);
+  margin-bottom: 10px;
+  font-family: "Cinzel Decorative", serif;
+  text-shadow: 0 0 6px rgba(232, 200, 120, 0.4);
+  letter-spacing: 1px;
+}
+
+.personajes-header {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.personajes-header h1 {
+  font-family: "Cinzel Decorative", serif;
+  font-size: 2.8rem;
+  text-align: center;
+  color: var(--dorado-brillante);
+  margin-bottom: 10px;
+  text-shadow: 0 0 6px rgba(232, 200, 120, 0.4);
+}
+
+.personajes-header p {
+  text-align: center;
+  font-size: 1.2rem;
+  color: var(--texto-suave);
+}
+
+.admin-table td,
+.admin-table th {
+    color: var(--texto) !important;
+}

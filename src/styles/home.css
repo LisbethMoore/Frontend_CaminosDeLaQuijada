@@ -1,0 +1,142 @@
+/* HERO — fondo blanco con acentos dorados y azules */
+.hero {
+  position: relative;
+  min-height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #111;
+  font-family: 'Cinzel Decorative', serif;
+  background: linear-gradient(180deg, #FFFFFF 0%, #F5F6F8 100%);
+  overflow: hidden;
+  border-top: 3px solid #C8AA6E; /* Dorado separador visual */
+}
+
+/*Luz ambiental azul*/
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 650px;
+  height: 650px;
+  background: radial-gradient(circle, rgba(0,173,239,0.18) 0%, transparent 80%);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  filter: blur(100px);
+  z-index: 0;
+}
+
+/* Contenido central */
+.hero-content {
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 60px 50px;
+  border-radius: 16px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  box-shadow: 0 0 40px rgba(0,0,0,0.08);
+  backdrop-filter: blur(10px);
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 0.6rem;
+  color: #C8AA6E; 
+  text-shadow: 0 0 8px rgba(227,195,114,0.3);
+}
+
+.hero-content h2 {
+  font-size: 1.4rem;
+  color: #444;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 2rem;
+  line-height: 1.7;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Botones */
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Botón dorado */
+.btn.gold {
+  background: linear-gradient(135deg, #C8AA6E, #E3C372);
+  color: #0A0A0C;
+  padding: 14px 32px;
+  border-radius: 8px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(200,170,110,0.25);
+  border: none;
+}
+
+.btn.gold:hover {
+  background: linear-gradient(135deg, #E3C372, #F5E5A6);
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(227,195,114,0.5);
+}
+
+/*Botón azul */
+.btn.blue {
+  background: linear-gradient(135deg, #00ADEF, #1DC3FF);
+  color: #FFFFFF;
+  padding: 14px 32px;
+  border-radius: 8px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 20px rgba(0,173,239,0.3);
+  border: none;
+}
+
+.btn.blue:hover {
+  background: linear-gradient(135deg, #1DC3FF, #4DE4FF);
+  transform: scale(1.05);
+  box-shadow: 0 0 35px rgba(29,195,255,0.4);
+}
+
+/* Animación de entrada */
+@keyframes fadeInHero {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-content {
+  animation: fadeInHero 1s ease forwards;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-content {
+    padding: 40px 30px;
+  }
+
+  .btn.gold, .btn.blue {
+    padding: 12px 24px;
+  }
+}

@@ -1,0 +1,196 @@
+/* --------- Fuentes --------- */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:wght@400;600&display=swap');
+
+/* --------- Variables de color --------- */
+:root {
+  --fondo: #FFFFFF;          /* Fondo blanco puro */
+  --panel: #000000;          /* Negro absoluto para navbar */
+  --gris-oscuro: #121212;    /* Gris muy oscuro para textos o footer */
+  --texto: #111111;          /* Texto principal negro suave */
+  --texto-suave: #555555;    /* Texto secundario */
+  --dorado: #C8AA6E;         /* Dorado clásico LoL */
+  --dorado-brillante: #E3C372; /* Dorado brillante */
+  --azul: #00ADEF;           /* Azul brillante LoL */
+  --azul-hover: #1DC3FF;     /* Azul claro hover */
+  --blanco: #FFFFFF;
+  --sombra: rgba(0, 0, 0, 0.1);
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--fondo);
+  color: var(--texto);
+  font-family: 'Cormorant Garamond', serif;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Contenedor */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Tipografía */
+h1, h2, h3, h4 {
+  font-family: 'Cinzel Decorative', serif;
+  color: var(--gris-oscuro);
+}
+
+p {
+  font-size: 1.1rem;
+  color: var(--texto-suave);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* NAVBAR — negra con texto blanco*/
+.nav {
+  background: var(--panel); /* NEGRO PURO */
+  border-bottom: 3px solid var(--dorado);
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Marca del juego */
+.brand {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--dorado-brillante);
+  letter-spacing: 1px;
+  text-shadow: 0 0 8px rgba(227,195,114,0.3);
+}
+
+/* Menú */
+.menu {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.menu a {
+  color: var(--blanco);
+  font-weight: 600;
+  transition: all 0.3s ease;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+.menu a:hover,
+.menu a.active {
+  color: var(--dorado-brillante);
+}
+
+/*  Botón "Notificar" (azul brillante)  */
+.menu .btn.primary {
+  background: linear-gradient(135deg, var(--azul), var(--azul-hover));
+  color: var(--blanco);
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(0,173,239,0.3);
+}
+
+.menu .btn.primary:hover {
+  background: linear-gradient(135deg, var(--azul-hover), #4DE4FF);
+  color: #000;
+  transform: scale(1.05);
+}
+
+/* BOTONES DORADOS*/
+.btn {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--dorado), var(--dorado-brillante));
+  color: #111;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  transition: all 0.3s ease;
+  text-align: center;
+  border: none;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, var(--dorado-brillante), #F5E5A6);
+  transform: scale(1.03);
+}
+
+/* SECCIONES GENERALES*/
+section {
+  padding: 70px 0;
+  background: var(--fondo); /* BLANCO */
+}
+
+img {
+  max-width: 100%;
+  display: block;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px var(--sombra);
+}
+
+.shadow-box {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(0,0,0,0.1);
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+/*FOOTER — negro con dorado*/
+.footer {
+  background: var(--panel);
+  color: var(--blanco);
+  text-align: center;
+  padding: 25px 0;
+  border-top: 3px solid var(--dorado);
+  margin-top: 60px;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+  box-shadow: 0 -3px 10px rgba(0,0,0,0.6);
+}
+
+/*RESPONSIVO*/
+@media (max-width: 768px) {
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .btn {
+    padding: 10px 20px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+}

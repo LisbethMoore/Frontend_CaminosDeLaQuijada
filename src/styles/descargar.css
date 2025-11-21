@@ -1,0 +1,201 @@
+/* --------- Hero principal --------- */
+.download-hero {
+  text-align: center;
+  background: var(--fondo);
+  padding: 80px 20px;
+  color: var(--texto);
+  position: relative;
+  overflow: hidden;
+}
+
+/* ✨ Luz ambiental dorada */
+.download-hero::before {
+  content: "";
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  background: radial-gradient(circle, rgba(200,170,110,0.15) 0%, transparent 70%);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  filter: blur(60px);
+  z-index: 0;
+}
+
+.download-hero h1 {
+  font-size: 2.6rem;
+  font-family: 'Cinzel Decorative', serif;
+  color: var(--dorado-brillante);
+  margin-bottom: 20px;
+  text-shadow: 0 0 8px rgba(227,195,114,0.4);
+  position: relative;
+  z-index: 1;
+}
+
+.download-hero .hero-img {
+  width: 60%;
+  max-width: 600px;
+  border-radius: 12px;
+  margin: 25px 0;
+  box-shadow: 0 0 25px var(--sombra);
+  border: 2px solid rgba(200,170,110,0.25);
+  position: relative;
+  z-index: 1;
+}
+
+.download-hero p {
+  max-width: 700px;
+  margin: 0 auto 30px;
+  color: var(--texto-suave);
+  font-size: 1.15rem;
+  line-height: 1.8;
+  position: relative;
+  z-index: 1;
+}
+
+/* --------- Botón de descarga --------- */
+.download-hero .download-btn {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--dorado), var(--dorado-brillante));
+  color: var(--gris-oscuro);
+  padding: 14px 36px;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 0 20px rgba(200, 170, 110, 0.4);
+  border: 2px solid rgba(200, 170, 110, 0.5);
+}
+
+.download-hero .download-btn:hover {
+  background: linear-gradient(135deg, var(--dorado-brillante), #FFE09A);
+  color: var(--gris-oscuro);
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(227, 195, 114, 0.6);
+}
+
+/* --------- Requisitos --------- */
+.requisitos {
+  margin-top: 80px;
+  padding: 60px 20px;
+  background: var(--blanco);
+  color: var(--texto);
+  text-align: center;
+  border-top: 3px solid var(--dorado);
+}
+
+.requisitos h2 {
+  font-family: 'Cinzel Decorative', serif;
+  color: var(--dorado-brillante);
+  font-size: 2rem;
+  margin-bottom: 40px;
+  text-shadow: 0 0 6px rgba(200,170,110,0.2);
+}
+
+.requisitos .grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+/* Tarjetas */
+.requisitos .card {
+  background: var(--fondo);
+  border-radius: 10px;
+  box-shadow: 0 4px 10px var(--sombra);
+  padding: 25px;
+  width: 300px;
+  border: 1px solid rgba(200,170,110,0.3);
+  transition: all 0.3s ease;
+}
+
+.requisitos .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 20px rgba(200,170,110,0.3);
+  border-color: var(--dorado-brillante);
+}
+
+.requisitos h3 {
+  color: var(--dorado-brillante);
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+  font-family: 'Cinzel Decorative', serif;
+}
+
+.requisitos li {
+  margin-bottom: 8px;
+  color: var(--texto-suave);
+  font-size: 1rem;
+  list-style: none;
+}
+
+/* --------- Instrucciones --------- */
+.instrucciones {
+  background: var(--fondo);
+  padding: 80px 20px;
+  color: var(--texto);
+  text-align: center;
+  border-top: 3px solid var(--dorado);
+}
+
+.instrucciones h2 {
+  font-family: 'Cinzel Decorative', serif;
+  color: var(--dorado-brillante);
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.instrucciones ol {
+  max-width: 700px;
+  margin: 0 auto;
+  color: var(--texto-suave);
+  line-height: 1.8;
+  font-size: 1.1rem;
+  text-align: left;
+}
+
+.instrucciones li {
+  margin-bottom: 14px;
+  border-left: 3px solid var(--dorado);
+  padding-left: 15px;
+  transition: 0.3s;
+}
+
+.instrucciones li:hover {
+  color: var(--dorado-brillante);
+  transform: translateX(4px);
+}
+
+/* --------- Animación --------- */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.download-hero, .requisitos, .instrucciones {
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+/* --------- Responsivo --------- */
+@media (max-width: 768px) {
+  .download-hero h1 {
+    font-size: 2rem;
+  }
+
+  .download-hero .hero-img {
+    width: 90%;
+  }
+
+  .requisitos .grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .instrucciones ol {
+    padding-left: 10px;
+  }
+}

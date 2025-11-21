@@ -1,0 +1,190 @@
+/* ===================== */
+/* PANEL ADMIN           */
+/* ===================== */
+
+.admin-panel {
+  background: var(--fondo);
+  min-height: 100vh;
+  padding-bottom: 50px;
+}
+
+/* HEADER */
+.admin-header {
+  text-align: center;
+  margin: 40px auto;
+}
+
+.admin-header h1 {
+  font-family: "Cinzel Decorative", serif;
+  font-size: 2.7rem;
+  color: var(--dorado-brillante);
+  text-shadow: 0 0 10px rgba(232, 200, 120, 0.7);
+}
+
+.admin-header p {
+  max-width: 700px;
+  margin: 10px auto 20px;
+  color: var(--texto-suave);
+}
+
+.admin-crear {
+  display: inline-block;
+  margin-top: 20px;
+}
+
+/* ===================== */
+/* TABLA                 */
+/* ===================== */
+
+.admin-table-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #5d5c5c;
+  border: 2px solid var(--dorado-brillante);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* ENCABEZADOS */
+.admin-table th {
+  background: #0f0f0f;
+  color: var(--dorado-brillante);
+  padding: 16px;
+  font-size: 1.3rem;
+  font-family: "Cinzel Decorative", serif;
+  text-shadow: 0 0 6px rgba(232, 200, 120, 0.8);
+  border-bottom: 2px solid var(--dorado-brillante);
+  letter-spacing: 1px;
+}
+
+/* CELDAS */
+.admin-table td {
+  padding: 16px;
+  color: var(--blanco);
+  font-size: 1.1rem;
+  border-bottom: 1px solid rgba(232, 200, 120, 0.25);
+}
+
+/* FOTO */
+.admin-img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  border: 2px solid var(--dorado-brillante);
+  border-radius: 6px;
+  background: #111;
+}
+
+/* BOTONES */
+.btn-edit {
+  background: #2b8a31;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  color: #ffffff;
+  font-weight: bold;
+  margin: 5px;
+}
+
+.btn-delete {
+  background: #8a2b2b;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+}
+
+/* ===================== */
+/* MODAL (CREAR PERSONAJE) */
+/* ===================== */
+
+.modal-admin {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.75);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 80px; /* 🔥 Aparece arriba, no al fondo */
+  z-index: 2000;
+}
+
+.modal-content-admin {
+  background: var(--panel);
+  padding: 30px;
+  width: 480px;
+  border-radius: 12px;
+  border: 2px solid var(--dorado-brillante);
+  box-shadow: 0 0 20px rgba(232,200,120,0.5);
+}
+
+.modal-content-admin h2 {
+  text-align: center;
+  font-family: "Cinzel Decorative", serif;
+  color: var(--dorado-brillante);
+  margin-bottom: 20px;
+}
+
+.modal-content-admin form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.modal-content-admin input,
+.modal-content-admin textarea {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid var(--dorado);
+  background: #fff;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.form-error {
+  color: red;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.admin-table th{
+  color: var(--dorado-brillante) !important;
+}
+.admin-table td,
+.admin-table tr,
+.admin-table {
+  color: var(--blanco) !important;
+}
+
+.modal-content-admin label {
+  color: var(--dorado-brillante);
+  font-weight: bold;
+  font-family: "Cinzel Decorative", serif;
+  margin-bottom: 6px;
+  display: block;
+  text-shadow: 0 0 6px rgba(227,195,114,0.4);
+}
+
+.error-text {
+  color: #ff4d4d;     
+  font-weight: bold;
+  margin-top: 10px;
+  font-size: 1rem;
+  text-align: center;
+}
